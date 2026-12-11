@@ -2,6 +2,8 @@
 
 An MCP server implementation exposing the WeatherXM PRO APIs as MCP tools, allowing clients to access weather station data, observations, and forecasts through the MCP protocol.
 
+> **No Pro API key?** Connect directly to our hosted, pay-per-call stateless MCP 2.0 server at `https://agent.weatherxm.com/mcp` — free FACT 2025 accuracy rankings plus `$0.005`–`$0.015` USDC on Base via x402 v2 (no account or API key required).
+
 ## Choosing an access path
 
 | You are… | Use | Auth / billing |
