@@ -2,6 +2,14 @@
 
 An MCP server implementation exposing the WeatherXM PRO APIs as MCP tools, allowing clients to access weather station data, observations, and forecasts through the MCP protocol.
 
+## Choosing an access path
+
+| You are… | Use | Auth / billing |
+|---|---|---|
+| A team needing station data, portal, SLAs, volume | **WeatherXM PRO MCP** (this repo) + [pro.weatherxm.com](https://pro.weatherxm.com) | PRO API key, subscription |
+| An autonomous agent needing occasional live weather | **[WeatherXM Agent API](https://agent.weatherxm.com)**: REST + `/mcp` | No key; pay per call in USDC on Base (x402), $0.005–$0.015 |
+| Choosing which forecast model to trust | **[FACT](https://fact.weatherxm.com)**: `https://fact.weatherxm.com/mcp` | Free, no auth |
+
 ## Features
 
 - Get stations near a location (latitude, longitude, radius)
